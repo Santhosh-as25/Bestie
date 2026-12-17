@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" aria-label="Thank you message">
+    <div class="ribbon ribbon-left"></div>
+    <div class="ribbon ribbon-right"></div>
+
+    <div class="gift-icon" aria-hidden="true">
+      <span class="gift-lid"></span>
+      <span class="gift-box"></span>
+      <span class="gift-bow"></span>
+    </div>
+
+    <p class="eyebrow">A little note for you</p>
+    <h1>Thank you for<br><em>Chocolates are yummy!</em></h1>
+    <p class="message">
+      It truly made my day
+    </p>
+
+    <button id="celebrate" type="button" aria-label="Celebrate with confetti">
+      <span>click here</span>
+      <span class="heart" aria-hidden="true">♥</span>
+      
+    </button>
+  </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
